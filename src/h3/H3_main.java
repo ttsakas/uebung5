@@ -24,15 +24,14 @@ public class H3_main {
 	            return false;
 	        }
 
-	        // Kopien erstellen, damit Originalarrays nicht verändert werden
+	        //Kopien machen
 	        int[] copyA = Arrays.copyOf(a, a.length);
 	        int[] copyB = Arrays.copyOf(b, b.length);
 
-	        // Beide Arrays sortieren
+	       
 	        Arrays.sort(copyA);
 	        Arrays.sort(copyB);
 
-	        // Nach Sortierung müssen sie identisch sein
 	        return Arrays.equals(copyA, copyB);
 	    }
     }
